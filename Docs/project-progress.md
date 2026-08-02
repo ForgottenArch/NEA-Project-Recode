@@ -5,7 +5,7 @@
 
 ## Outcome
 
-Create a clean, self-hostable reconstruction with explicit input, runtime, transport, authoritative-state, and presentation boundaries. All compatibility conclusions must be evidence-backed and reproducible without private material.
+Replace the retired native Player with a self-hostable Babylon.js Player while preserving explicit input, runtime, transport, and authoritative-state boundaries. The project targets measured high-fidelity behavior, not an unsupported 1:1 claim.
 
 ## Now
 
@@ -15,22 +15,22 @@ Create a clean, self-hostable reconstruction with explicit input, runtime, trans
 
 **Acceptance:** project purpose, privacy boundary, architecture gate, contribution rules, AI task contract, and future directory ownership are documented.
 
-**Known limitation:** no implementation, package interface, runtime behavior, or compatibility claim exists yet.
+**Known limitation:** no implementation, package interface, runtime behavior, Babylon.js Player, or compatibility claim exists yet.
 
 ## Next
 
-### [REC-002] Define the first executable vertical slice
+### [REC-002] Define the Babylon.js Player migration baseline
 
 **Scope:** architecture decision and test plan only.
 
-**Acceptance:** select one minimal public input, define the first package boundary and observable output, identify evidence, and specify a focused validation command.
+**Acceptance:** define the first Babylon.js Player shell, its package boundary, a minimal scene/input/output contract, legacy behavior being replaced, evidence source, and focused validation command.
 
 **Blocker:** requires a maintainer-approved product target and evidence source.
 
 ## Deferred
 
 - Importing historical maps or assets.
-- Binary/protocol compatibility claims.
+- Unmeasured 1:1 compatibility claims.
 - Full script API surface.
-- Physics, multiplayer, and player-client recreation.
-- Any code or asset transfer from OpenVer or a private reference workspace.
+- Physics, multiplayer, and complete Player recreation before a tested Babylon.js vertical slice.
+- Reuse of the retired native Player engine, bundles, or runtime assets.

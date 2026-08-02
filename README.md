@@ -1,12 +1,12 @@
 # NEA-Project Recode
 
-NEA-Project Recode is a clean, evidence-first reconstruction of the discontinued `dao3.fun` game runtime. It is a new implementation project, not a repackaging of NEA Project OpenVer or a claim of binary, protocol, or behavioral equivalence.
+NEA-Project Recode migrates the NEA Project architecture away from the retired native `dao3.fun` Player engine and onto Babylon.js. The goal is a self-hostable web Player with progressively measured, high-fidelity behavioral compatibility.
 
-The project will establish a small, self-hostable runtime from documented and reviewed behavior. Historical material may inform a conclusion, but unknown behavior remains explicitly deferred rather than guessed.
+The original Player engine, its bundles, and its runtime assets must not be used, shipped, or required by this repository. Existing NEA Project architecture and legally reviewable behavior may inform migration work; unknown behavior remains explicitly deferred rather than guessed.
 
 ## Project status
 
-The repository is in its foundation phase. It currently contains governance and planning documents only; no runtime, importer, map package, compatibility claim, or runnable demo has been accepted yet.
+The repository is in its foundation phase. It currently contains governance and migration planning only; no Babylon.js Player, importer, map package, or runnable demo has been accepted yet.
 
 ## Start here
 
@@ -17,6 +17,7 @@ The repository is in its foundation phase. It currently contains governance and 
 | Plan or review an architectural change | [Architecture governance](Docs/architecture-governance.md) |
 | Find the current milestone | [Project progress](Docs/project-progress.md) |
 | Select a scoped task | [Development backlog](Docs/development-backlog.md) |
+| Follow the engine replacement plan | [Babylon.js migration plan](Docs/babylon-migration-plan.md) |
 | Contribute safely | [Contributing](CONTRIBUTING.md) |
 | Work with an AI agent | [AI task template](Docs/ai/task-template.md) and [agent rules](AGENTS.md) |
 
@@ -25,15 +26,15 @@ The repository is in its foundation phase. It currently contains governance and 
 The architecture will be designed and accepted in small, independently testable layers:
 
 ```text
-Reviewed project input
+Reviewed project input and preserved package data
   -> Import and validation boundary
   -> Client and server script runtimes
   -> Transport boundary
   -> Authoritative game runtime
-  -> Web player presentation
+  -> Babylon.js Player presentation
 ```
 
-No layer has been implemented yet. The diagram is a planning boundary, not a compatibility assertion.
+No layer has been implemented yet. The diagram is a migration boundary, not a claim of 1:1 compatibility.
 
 ## Privacy and publication
 

@@ -1,6 +1,6 @@
 # Contributing to NEA-Project Recode
 
-NEA-Project Recode is a clean reconstruction effort. Contributions must improve the new implementation or its reviewed evidence without importing private material or treating another project as source code.
+NEA-Project Recode migrates NEA Project from the retired native Player engine to a Babylon.js Player. Contributions must advance the new architecture without reintroducing the retired engine or exposing private material.
 
 ## Before changing code
 
@@ -13,7 +13,8 @@ NEA-Project Recode is a clean reconstruction effort. Contributions must improve 
 
 - Keep import, runtime, transport, persistence, presentation, and evidence changes separate and explicit.
 - Preserve a public/private boundary. Never contribute credentials, browser data, private maps, private captures, token-bearing URLs, personal archives, or unreviewed recovered assets.
-- Do not copy code, generated reports, or fixtures from OpenVer or any other reference project. Reimplement the needed behavior from reviewed evidence, or leave it deferred.
+- Do not copy, ship, or depend on the retired native Player engine, its bundles, or its runtime assets.
+- Existing NEA Project code and reports may be used as migration references when their provenance is recorded. Move only the required responsibility into an explicit Recode module; remove legacy Player coupling instead of preserving it.
 - Keep technical documentation and diagnostics in English. Chinese user-facing material, if any, belongs in `Docs/zh/`.
 - Run the narrowest relevant validation and report every command actually run.
 

@@ -2,14 +2,14 @@
 
 ## Mission
 
-Build a maintainable, evidence-first reconstruction of the DAO3 / `dao3.fun` runtime. This repository is a new implementation. Do not copy implementation code, private material, generated output, or unreviewed assets from OpenVer or any other local project.
+Migrate NEA Project to a maintainable, evidence-first Babylon.js Player for the DAO3 / `dao3.fun` runtime. The retired native Player engine must be fully replaced. Existing NEA Project architecture may be inspected and migrated deliberately, but do not copy or depend on the original Player engine, its bundles, or its runtime assets.
 
 ## Repository boundaries
 
 - `Docs/`: governance, architecture decisions, progress, and contributor guidance.
 - `Docs/ai/`: bounded AI task templates and collaboration guidance.
 - `packages/`: future independently owned runtime packages.
-- `apps/`: future runnable applications and presentation layers.
+- `apps/player-web/`: future Babylon.js Player application and presentation layer.
 - `tests/`: cross-package conformance and integration tests.
 - `evidence/`: reviewed, publishable evidence and fixture metadata only.
 - `tools/`: deterministic maintenance and validation helpers.
@@ -22,7 +22,9 @@ Do not create implementation directories until their ownership, public interface
 - Inspect private material only when a declared task requires it, using the minimum necessary input. Record only redacted, reproducible conclusions.
 - Keep evidence, generated reports, and executable code separate.
 - Do not invent historical behavior. Classify it as `compatible`, `partial`, `declared-only`, `recovered-only`, `evidence-deferred`, or `unsupported`.
-- Do not introduce a dependency, path, import, or asset copied from OpenVer, external bypass projects, or local reference worktrees. Rebuild a neutral fixture or document an evidence gap instead.
+- Never introduce a dependency, path, import, bundle, binary, asset, or runtime fallback from the retired native Player engine.
+- Existing NEA Project code may be used as a migration reference only when its provenance and target responsibility are recorded. Port behavior into the new architecture; do not carry over legacy Player coupling, undocumented globals, or bundled runtime assets.
+- Do not use external bypass projects or local reference worktrees as hidden runtime dependencies or fixture sources.
 
 ## Change discipline
 
@@ -34,7 +36,8 @@ Do not create implementation directories until their ownership, public interface
 
 ## Architecture and maintainability
 
-- Keep import/validation, runtime behavior, transport, persistence, presentation, and evidence access as separate responsibilities.
+- Keep import/validation, runtime behavior, transport, persistence, Babylon.js presentation, and evidence access as separate responsibilities.
+- Every Babylon.js feature must name the old behavior it replaces, the new owning module, the evidence supporting it, and a focused visual or behavioral validation.
 - Before a refactor, map responsibilities, dependencies, mutable state, external IO, lifecycle ordering, and test gaps. Then propose one smallest safe extraction and wait for approval when the task is an architecture phase.
 - Avoid forwarding-only modules and speculative abstractions. Each module must own a cohesive responsibility and reduce coupling.
 - Validate external input at every boundary. Handle filesystem, network, subprocess, and transport failures explicitly, with timeouts where applicable.
