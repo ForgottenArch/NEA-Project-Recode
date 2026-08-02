@@ -1,6 +1,6 @@
-# ForgottenArch Recode
+# NEA-Project Recode
 
-ForgottenArch Recode is a clean, evidence-first reconstruction of the discontinued `dao3.fun` game runtime. It is a new implementation project, not a repackaging of NEA Project OpenVer or a claim of binary, protocol, or behavioral equivalence.
+NEA-Project Recode is a clean, evidence-first reconstruction of the discontinued `dao3.fun` game runtime. It is a new implementation project, not a repackaging of NEA Project OpenVer or a claim of binary, protocol, or behavioral equivalence.
 
 The project will establish a small, self-hostable runtime from documented and reviewed behavior. Historical material may inform a conclusion, but unknown behavior remains explicitly deferred rather than guessed.
 
