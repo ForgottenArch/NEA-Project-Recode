@@ -1,0 +1,48 @@
+# Contributing to ForgottenArch Recode
+
+ForgottenArch Recode is a clean reconstruction effort. Contributions must improve the new implementation or its reviewed evidence without importing private material or treating another project as source code.
+
+## Before changing code
+
+1. Read [the reconstruction policy](Docs/reconstruction-policy.md), [repository layout](Docs/repository-layout.md), and [architecture governance](Docs/architecture-governance.md).
+2. Select one task from [the development backlog](Docs/development-backlog.md) or propose a scoped task.
+3. State a task ID, allowed paths, evidence source, observable acceptance criteria, and focused validation command.
+4. Record an evidence gap when behavior is not established. Do not substitute a plausible default.
+
+## Contribution rules
+
+- Keep import, runtime, transport, persistence, presentation, and evidence changes separate and explicit.
+- Preserve a public/private boundary. Never contribute credentials, browser data, private maps, private captures, token-bearing URLs, personal archives, or unreviewed recovered assets.
+- Do not copy code, generated reports, or fixtures from OpenVer or any other reference project. Reimplement the needed behavior from reviewed evidence, or leave it deferred.
+- Keep technical documentation and diagnostics in English. Chinese user-facing material, if any, belongs in `Docs/zh/`.
+- Run the narrowest relevant validation and report every command actually run.
+
+## Pull requests
+
+Branch from `main`, keep one logical change per pull request, and use a concise conventional-style subject such as `feat: add project input schema` or `docs: define evidence review process`.
+
+Before requesting review, inspect the complete diff, run `git diff --check`, confirm that changes stay within the declared scope, and verify that no private or generated material was hand-edited.
+
+Use this description structure:
+
+```text
+Task ID: [REC-000]
+
+Goal:
+- observable outcome
+
+Scope:
+- changed paths
+
+Evidence:
+- source class and what it establishes
+
+Compatibility impact:
+- compatible, partial, declared-only, recovered-only, evidence-deferred, or unsupported
+
+Validation:
+- command: result
+
+Risks and follow-up:
+- remaining limitation
+```

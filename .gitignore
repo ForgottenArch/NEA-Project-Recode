@@ -1,0 +1,21 @@
+# Local and private operator material
+.workspace/
+private/
+evidence/private/
+captures/
+*.local
+*.local.*
+.env
+.env.*
+
+# Node and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
