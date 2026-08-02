@@ -2,7 +2,7 @@
 
 ## Purpose
 
-ForgottenArch Recode is a new codebase informed by reviewed evidence. It does not inherit OpenVer implementation, release history, generated reports, or compatibility claims.
+NEA-Project Recode is a new codebase informed by reviewed evidence. It does not inherit OpenVer implementation, release history, generated reports, or compatibility claims.
 
 ## Allowed inputs
 

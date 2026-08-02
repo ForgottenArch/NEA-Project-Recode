@@ -1,6 +1,6 @@
-# Contributing to ForgottenArch Recode
+# Contributing to NEA-Project Recode
 
-ForgottenArch Recode is a clean reconstruction effort. Contributions must improve the new implementation or its reviewed evidence without importing private material or treating another project as source code.
+NEA-Project Recode is a clean reconstruction effort. Contributions must improve the new implementation or its reviewed evidence without importing private material or treating another project as source code.
 
 ## Before changing code
 

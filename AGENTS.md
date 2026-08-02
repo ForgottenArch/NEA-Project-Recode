@@ -1,4 +1,4 @@
-# ForgottenArch Recode Agent Rules
+# NEA-Project Recode Agent Rules
 
 ## Mission
 
