@@ -27,3 +27,7 @@ deobfuscate/
 .workspace/
 .runtime-logs/
 coverage/
+
+# Local design notes and assistant context are not part of the public package.
+/docs/
+/CLAUDE.md
