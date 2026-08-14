@@ -29,7 +29,7 @@ work.
 
 ## Requirements
 
-- Rust stable
+- Rust 1.96.0
 - the wasm32-unknown-unknown target
 - [Trunk](https://trunkrs.dev/)
 - a current desktop browser with WebGPU
