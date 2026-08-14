@@ -1,0 +1,36 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - uses: taiki-e/install-action@v2
+        with:
+          tool: trunk
+      - name: Test
+        run: cargo test --workspace
+      - name: Build web bundle
+        run: trunk build --release
+      - name: Package web bundle
+        run: tar -czf nea-project-recode-web.tar.gz -C dist .
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: nea-project-recode-web.tar.gz
+          generate_release_notes: true
+          prerelease: ${{ contains(github.ref_name, 'alpha') || contains(github.ref_name, 'beta') || contains(github.ref_name, 'rc') }}
