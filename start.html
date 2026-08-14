@@ -130,7 +130,7 @@
   <link data-trunk rel="copy-file" href="index.html" />
 
   <!-- trunk 入口：编译期注入 wasm-bindgen 生成的 JS 胶水 + WASM 二进制 -->
-  <link data-trunk rel="rust" href="crates/client/Cargo.toml" data-type="main"
+  <link data-trunk rel="rust" href="Cargo.toml" data-type="main"
         data-wasm-opt="z"
         data-wasm-opt-params="--enable-bulk-memory --enable-nontrapping-float-to-int --enable-sign-ext --enable-mutable-globals --enable-reference-types --enable-multivalue"
         data-no-import="false" />

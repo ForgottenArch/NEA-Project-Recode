@@ -9,6 +9,19 @@ members = [
     "crates/protocol",
 ]
 
+[package]
+name = "nea-web"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+path = "crates/web_entry.rs"
+
+[dependencies]
+voxweb-client = { path = "crates/client" }
+
 [workspace.package]
 version = "0.7.0-alpha.5"
 edition = "2024"
