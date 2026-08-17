@@ -484,6 +484,7 @@ impl Schema {
     }
 
     /// JS `diff(base, target, stream) -> bool`.
+    #[allow(unused_assignments)]
     pub fn diff(&self, base: &Value, target: &Value, out: &mut WriteStream) -> bool {
         match self {
             Schema::Boolean(_) => {

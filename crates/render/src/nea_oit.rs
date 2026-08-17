@@ -15,11 +15,9 @@ struct OitUniform {
 }
 
 pub struct NeaOit {
-    width: u32,
-    height: u32,
-    opaque_texture: wgpu::Texture,
+    _opaque_texture: wgpu::Texture,
     opaque_view: wgpu::TextureView,
-    nodes: [wgpu::Buffer; BAND_COUNT],
+    _nodes: [wgpu::Buffer; BAND_COUNT],
     offsets: [wgpu::Buffer; BAND_COUNT],
     layout: wgpu::BindGroupLayout,
     group: wgpu::BindGroup,
@@ -153,11 +151,9 @@ impl NeaOit {
             cache: None,
         });
         Self {
-            width,
-            height,
-            opaque_texture,
+            _opaque_texture: opaque_texture,
             opaque_view,
-            nodes,
+            _nodes: nodes,
             offsets,
             layout,
             group,

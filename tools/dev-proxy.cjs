@@ -7,6 +7,7 @@ const path = require("path");
 const DIST = path.resolve(process.env.VOXWEB_DIST || "dist");
 const BACKEND = { host: "127.0.0.1", port: 14323 };
 const PORT = 18080;
+const ALLOWED_ORIGIN = `http://127.0.0.1:${PORT}`;
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -28,7 +29,7 @@ function proxyToBackend(req, res) {
     (pRes) => {
       const headers = {
         "content-type": pRes.headers["content-type"] || "application/octet-stream",
-        "access-control-allow-origin": "*",
+        "access-control-allow-origin": ALLOWED_ORIGIN,
       };
       if (pRes.headers["content-length"] !== undefined) {
         headers["content-length"] = pRes.headers["content-length"];
@@ -65,7 +66,7 @@ const server = http.createServer((req, res) => {
     const ext = path.extname(file).toLowerCase();
     res.writeHead(200, {
       "content-type": MIME[ext] || "application/octet-stream",
-      "access-control-allow-origin": "*",
+      "access-control-allow-origin": ALLOWED_ORIGIN,
       "cache-control": "no-store, no-cache, must-revalidate",
       pragma: "no-cache",
       expires: "0",
