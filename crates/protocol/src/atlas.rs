@@ -6,7 +6,7 @@
 //! a 32×32 tile grid. Pure decode + tile math — native-testable with the
 //! real archive PNGs; the browser path feeds the same tiles to WebGPU.
 
-use crate::blockinfo::{texture_tile, BLOCK_COLOR_SIZE};
+use crate::blockinfo::texture_tile;
 
 /// Decoded 512×512 RGBA atlas.
 #[derive(Clone, Debug)]
@@ -76,6 +76,7 @@ pub fn face_tile(texture_value: u16) -> (u32, u32) {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::blockinfo::BLOCK_COLOR_SIZE;
 
     fn sample_atlas() -> AtlasImage {
         // 64×64 RGBA: 4×4 grid of 16px tiles; tile (0,0) = red,

@@ -27,7 +27,10 @@ version = "0.7.0-alpha.5"
 edition = "2024"
 
 [workspace.lints.rust]
-unsafe_code = "warn"
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = "warn"
 
 [workspace.dependencies]
 # --- 图形 (WASM 目标: winit 启用 web feature) ---
